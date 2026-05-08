@@ -1,0 +1,30 @@
+# Java build output
+*.class
+bin/
+build/
+out/
+target/
+
+# Native/object/executable files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.app
+
+# Compressed files - do not commit to repository
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.tgz
+
+# OS/editor files
+.DS_Store
+__MACOSX/
+*.swp
+.vscode/
+.idea/
